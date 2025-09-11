@@ -15,7 +15,7 @@ Created Blog page:
 ![web](https://kaleidoscopic-baklava-7a0a96.netlify.app/assets/images/full-web.png)
 
 ## Axe Developer Tool Test Result 
-My test results showed minimal issues even without implementing WCAG practices on my web page. This might be because the page contains very limited content. Additionally, many accessibility improvements require manual or interactive testing, which automated tools like Axe DevTools may not fully capture. However the only issue that i have is the <h 5 class="mb-3">About this blog</h 5>". Because using <h5> without preceding headings like <h1> to <h4> can break the semantic structure of the page. Screen readers and SEO tools rely on proper heading hierarchy to understand content flow.
+My test results showed minimal issues even without implementing WCAG practices on my web page. This might be because the page contains very limited content. Additionally, many accessibility improvements require manual or interactive testing, which automated tools like Axe DevTools may not fully capture. However the only issue that i have is the <h 5 class="mb-3">About this blog</h 5>". Because using h5 without preceding headings like h1 to h4 can break the semantic structure of the page. Screen readers and SEO tools rely on proper heading hierarchy to understand content flow.
 
 ![web](https://kaleidoscopic-baklava-7a0a96.netlify.app/assets/images/blog-test.png)
 
