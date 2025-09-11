@@ -43,7 +43,6 @@ export default function App() {
         <HeroBanner
           title={post.title}
           subtitle="Short & current take on frameworks and runtimes"
-          imgSrc={post.cover}
         />
 
         <Container className="my-5">
@@ -56,7 +55,7 @@ export default function App() {
 
             <Col lg={4} as="aside" aria-label="Sidebar">
               <div className="p-3 bg-light border rounded-3">
-                <h5 className="mb-3">About this blog</h5>
+                <h1 className="mb-3">About this blog</h1>
                 <p className="mb-0">
                   Bite-size updates on modern web frameworks, runtimes, and
                   deployment patterns written for builders who ship.

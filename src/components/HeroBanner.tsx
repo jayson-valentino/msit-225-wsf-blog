@@ -4,14 +4,13 @@ import type { CSSProperties } from "react";
 type Props = {
   title: string;
   subtitle: string;
-  imgSrc: string;
 };
 
-export default function HeroBanner({ title, subtitle, imgSrc }: Props) {
+export default function HeroBanner({ title, subtitle }: Props) {
   const style: CSSProperties = {
-    backgroundImage: `linear-gradient(rgba(0,0,0,.45), rgba(0,0,0,.55)), url("${imgSrc}")`,
     backgroundSize: "cover",
     backgroundPosition: "center",
+    backgroundColor: "#343a40",
   };
 
   return (

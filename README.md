@@ -1,21 +1,7 @@
-# Activity 2.1: Create and Submit an Accessible Component Library
 
-Name of Student/s: ​
-JAYSON B. VALENTINO
-
-Contact of Student/s: ​​
-09171173667 | jaysonvalentino22@gmail.com
-
-Program, Section, Subject: ​ MSIT 255
-
-Sem & School Year:​ ​
-1st Sem SY 2025-2026 
- 
- 
 Github Url: https://github.com/jayson-valentino/msit-225-wsf-blog
 
 Demo Url: https://kaleidoscopic-baklava-7a0a96.netlify.app/
-
 
 ## Framework: Vite + React + TS 
 React-Bootstrap Components:  
@@ -24,14 +10,18 @@ React-Bootstrap Components:
 - Content/UI: Card, Badge, ListGroup 
 - Form: Form, Button, Alert  
 
-Blog page:
+Created Blog page:
 
 ![web](https://kaleidoscopic-baklava-7a0a96.netlify.app/assets/images/full-web.png)
 
 ## Axe Developer Tool Test Result 
-My test results showed minimal issues even without implementing WCAG practices on my web page. This might be because the page contains very limited content. Additionally, many accessibility improvements require manual or interactive testing, which automated tools like Axe DevTools may not fully capture. Therefore, it's possible that the changes enhanced real-world accessibility without significantly affecting the automated score.
+My test results showed minimal issues even without implementing WCAG practices on my web page. This might be because the page contains very limited content. Additionally, many accessibility improvements require manual or interactive testing, which automated tools like Axe DevTools may not fully capture. However the only issue that i have is the <h5 class="mb-3">About this blog</h5>. Because using <h5> without preceding headings like <h1> to <h4> can break the semantic structure of the page. Screen readers and SEO tools rely on proper heading hierarchy to understand content flow.
 
 ![web](https://kaleidoscopic-baklava-7a0a96.netlify.app/assets/images/blog-test.png)
+
+Changing h5 to h1 solve the problem <h1 class="mb-3">About this blog</h1>
+
+![web](https://kaleidoscopic-baklava-7a0a96.netlify.app/assets/images/axe-problem-fix.png)
 
 ## Lighthouse Test Result
 npm run dev scores ~87
@@ -57,79 +47,3 @@ npm run preview (after build) hits 100
 ![web](https://kaleidoscopic-baklava-7a0a96.netlify.app/assets/images/after-build.png)
 
 ![web](https://kaleidoscopic-baklava-7a0a96.netlify.app/assets/images/build-inspect.png)
-
-
-
-# React + TypeScript + Vite
-
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
-
-Currently, two official plugins are available:
-
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
-
-```js
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      ...tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      ...tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      ...tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
-
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
-## License
-
-[MIT](https://choosealicense.com/licenses/mit/)
-
